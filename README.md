@@ -41,7 +41,3 @@ streamlit run streamlit_app.py
 - `models/kmeans_model.joblib` — обученная модель KMeans
 - `models/scaler.joblib` — StandardScaler pipeline
 - `notebooks/clustering.ipynb` — EDA и подбор k
-
-## Примечания
-- Если хотите, можно добавить автоматический скач с Kaggle при наличии API credentials.
-- Для отказа от категориальных признаков или ручной настройки предобработки — правьте `src/utils.py`.
